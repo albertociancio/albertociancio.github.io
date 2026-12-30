@@ -15,4 +15,4 @@ Contact
 ------
 Email: alberto.ciancio@glasgow.ac.uk
 
-Office: ASBS Building 6125, Adam Smith Business School, University of Glasgow, University Avenue, Glasgow, G12 8QQ, UK
+Office: ASBS Building 6125, Adam Smith Business School, University of Glasgow, 2 Discovery Place, Glasgow, G12 8QQ, UK
